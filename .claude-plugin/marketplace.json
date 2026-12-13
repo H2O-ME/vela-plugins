@@ -1,0 +1,12 @@
+{
+  "name": "vela-plugins",
+  "description": "Vela 官方插件市场示例：与 ZCode / Claude 插件生态同格式（marketplace.json + plugin.json）。",
+  "plugins": [
+    {
+      "name": "vela-hello",
+      "description": "Vela 示例插件：一个技能、一个斜杠命令、一个子智能体，用于验证插件安装与启停链路。",
+      "version": "0.1.0",
+      "source": "./plugins/vela-hello"
+    }
+  ]
+}
